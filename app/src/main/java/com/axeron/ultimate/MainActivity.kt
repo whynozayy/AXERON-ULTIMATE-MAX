@@ -69,6 +69,7 @@ import androidx.core.content.ContextCompat
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.compose.LocalLifecycleOwner
+import com.axeron.ultimate.ui.AxeronTheme
 import com.axeron.ultimate.data.DeviceDetector
 import com.axeron.ultimate.data.DeviceProfile
 import com.axeron.ultimate.data.GameCatalog
